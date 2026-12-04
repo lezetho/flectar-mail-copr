@@ -1,9 +1,9 @@
 %global debug_package %{nil}
-%global upstream_version 0.1.0-alpha.7
+%global upstream_version 0.1.0-beta.1
 
 Name:           flectar-mail
 Version:        0.1.0
-Release:        0.alpha.7%{?dist}
+Release:        0.beta.1%{?dist}
 Summary:        Native, offline-first email client
 License:        AGPL-3.0-only
 URL:            https://github.com/flectar/mail
@@ -57,5 +57,7 @@ appstreamcli validate --no-net %{buildroot}%{_datadir}/metainfo/com.flectar.mail
 %doc %{_docdir}/%{name}
 
 %changelog
+* Thu Dec 03 2026 Lezetho <hello@lezetho.xyz> - 0.1.0-0.beta.1
+- Update to 0.1.0-beta.1
 * Mon Oct 26 2026 Lezetho <hello@lezetho.xyz> - 0.1.0-0.alpha.7
 - Initial copr for 0.1.0-alpha.7
